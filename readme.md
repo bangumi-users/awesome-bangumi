@@ -28,8 +28,8 @@
 - [班固米马赛克瓷砖](https://bgm.tv/group/topic/344198) [![weizhenye/bangumi-mosaic-tile](https://img.shields.io/github/last-commit/weizhenye/bangumi-mosaic-tile?logo=Github)](https://github.com/weizhenye/bangumi-mosaic-tile) 
 - [Google custom search](https://cse.google.com/cse?cx=008561732579436191137:pumvqkbpt6w#gsc.tab=0)
 - [netabare](https://netaba.re/) - 个人评分分布和全站评分历史
-
-## API
+-  [动漫志 · Anime Atlas](https://geohu.com/anime) - 日本动画 1917–2026 编年史（13,169 部）+ 546 个圣地巡礼地点、30 条路线的交互地图，中/日/英三语，开源（[仓库](https://github.com/GeorgeSama-1/anime-atlas)）
+- ## API
 
 - [官方API](https://github.com/bangumi/api) [![bangumi/api](https://img.shields.io/github/last-commit/bangumi/api?logo=Github)](https://github.com/bangumi/api) 
 
